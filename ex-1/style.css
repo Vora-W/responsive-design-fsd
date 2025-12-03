@@ -22,12 +22,10 @@ h1 {
 }
 
 .line {
-  background: linear-gradient(
-    to bottom,
-    transparent 50%,
-    #ff8345,
-    hsla(20, 100%, 64%, 1)
-  );
+  background: linear-gradient(to bottom,
+      transparent 50%,
+      #ff8345,
+      hsla(20, 100%, 64%, 1));
 }
 
 h2 {
@@ -168,3 +166,103 @@ h3 {
 }
 
 /* Start coding here */
+@media only screen and (max-width: 600px) {
+  .body {
+    display: flex;
+    flex-direction: column;
+    align-items: space-between;
+    justify-content: center;
+    width: 100vw;
+  }
+
+  .topic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .categories {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    min-width: auto;
+    padding-bottom: 70px;
+  }
+
+  h1 {
+    font-size: 30px;
+    font-weight: 700;
+  }
+
+  .row-1,
+  .row-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 20px;
+  }
+
+  .row-1 {
+    margin-bottom: 20px;
+  }
+
+  .job-item,
+  .job-more {
+    position: relative;
+    width: 333px;
+    height: 268px;
+    padding: 30px;
+    margin: 2px 0px;
+    border: 1px solid #ededed;
+    border-radius: 8px;
+  }
+
+  .job-more {
+    position: relative;
+    cursor: pointer;
+    padding-left: 50px;
+  }
+
+  h2 {
+    position: absolute;
+    top: 175px;
+  }
+
+  h4 {
+    position: absolute;
+    top: 218px;
+  }
+
+  .arrow {
+    position: absolute;
+    left: 282px;
+    top: 210px;
+    align-self: flex-end;
+  }
+
+  .explore-more-arrow {
+    position: absolute;
+    left: 245px;
+    top: 150px;
+  }
+
+  .explore-more-arrow img {
+    filter: brightness(0) invert(1);
+  }
+
+
+  h3 {
+    position: absolute;
+    top: 80px;
+    left: 30px;
+  }
+
+}
